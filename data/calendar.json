@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-04T10:04:29Z",
+  "_generatedAt": "2026-12-04T20:13:25Z",
   "events": [
     {
       "name": "All Out Event",
@@ -17,17 +17,17 @@
       "end": "2026-11-25"
     },
     {
-      "name": "Hero Rally",
-      "start": "2026-11-23",
-      "end": "2026-12-07"
-    },
-    {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2026-11-23",
       "end": "2026-11-30"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Mobilization",
+      "start": "2026-11-23",
+      "end": "2026-11-29"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2026-11-23",
       "end": "2026-11-30"
     },
@@ -37,9 +37,9 @@
       "end": "2026-11-29"
     },
     {
-      "name": "Alliance Mobilization",
+      "name": "Hero Rally",
       "start": "2026-11-23",
-      "end": "2026-11-29"
+      "end": "2026-12-07"
     },
     {
       "name": "Sanctuary Battle",
@@ -62,24 +62,19 @@
       "end": "2026-11-30"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2026-11-29",
-      "end": "2026-12-02"
-    },
-    {
       "name": "Officer project",
       "start": "2026-11-29",
       "end": "2026-12-01"
     },
     {
+      "name": "Hall of Heroes",
+      "start": "2026-11-29",
+      "end": "2026-12-02"
+    },
+    {
       "name": "KVK Day 1",
       "start": "2026-11-30",
       "end": "2026-12-01"
-    },
-    {
-      "name": "Eternity's Reach",
-      "start": "2026-12-01",
-      "end": "2026-12-02"
     },
     {
       "name": "Vikings Vengeance",
@@ -88,6 +83,11 @@
     },
     {
       "name": "KVK Day 2",
+      "start": "2026-12-01",
+      "end": "2026-12-02"
+    },
+    {
+      "name": "Eternity's Reach",
       "start": "2026-12-01",
       "end": "2026-12-02"
     },
@@ -117,22 +117,7 @@
       "end": "2026-12-09"
     },
     {
-      "name": "Hero Rally",
-      "start": "2026-12-07",
-      "end": "2026-12-21"
-    },
-    {
-      "name": "Swordland Showdown",
-      "start": "2026-12-07",
-      "end": "2026-12-14"
-    },
-    {
       "name": "Alliance Championship Event",
-      "start": "2026-12-07",
-      "end": "2026-12-14"
-    },
-    {
-      "name": "Alliance Brawl Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -145,6 +130,21 @@
       "name": "Alliance Mobilization",
       "start": "2026-12-07",
       "end": "2026-12-13"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2026-12-07",
+      "end": "2026-12-14"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2026-12-07",
+      "end": "2026-12-14"
+    },
+    {
+      "name": "Hero Rally",
+      "start": "2026-12-07",
+      "end": "2026-12-21"
     },
     {
       "name": "Sanctuary Battle",
@@ -172,14 +172,14 @@
       "end": "2026-12-21"
     },
     {
-      "name": "Eternity's Reach",
-      "start": "2026-12-15",
-      "end": "2026-12-16"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2026-12-15",
       "end": "2026-12-18"
+    },
+    {
+      "name": "Eternity's Reach",
+      "start": "2026-12-15",
+      "end": "2026-12-16"
     },
     {
       "name": "All Out Event",
@@ -197,17 +197,17 @@
       "end": "2026-12-23"
     },
     {
-      "name": "Hero Rally",
-      "start": "2026-12-21",
-      "end": "2027-01-04"
-    },
-    {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2026-12-21",
       "end": "2026-12-28"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Mobilization",
+      "start": "2026-12-21",
+      "end": "2026-12-27"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2026-12-21",
       "end": "2026-12-28"
     },
@@ -217,9 +217,9 @@
       "end": "2026-12-27"
     },
     {
-      "name": "Alliance Mobilization",
+      "name": "Hero Rally",
       "start": "2026-12-21",
-      "end": "2026-12-27"
+      "end": "2027-01-04"
     },
     {
       "name": "Sanctuary Battle",
@@ -242,24 +242,19 @@
       "end": "2026-12-28"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2026-12-27",
-      "end": "2026-12-30"
-    },
-    {
       "name": "Officer project",
       "start": "2026-12-27",
       "end": "2026-12-29"
     },
     {
+      "name": "Hall of Heroes",
+      "start": "2026-12-27",
+      "end": "2026-12-30"
+    },
+    {
       "name": "KVK Day 1",
       "start": "2026-12-28",
       "end": "2026-12-29"
-    },
-    {
-      "name": "Eternity's Reach",
-      "start": "2026-12-29",
-      "end": "2026-12-30"
     },
     {
       "name": "Vikings Vengeance",
@@ -268,6 +263,11 @@
     },
     {
       "name": "KVK Day 2",
+      "start": "2026-12-29",
+      "end": "2026-12-30"
+    },
+    {
+      "name": "Eternity's Reach",
       "start": "2026-12-29",
       "end": "2026-12-30"
     },
@@ -297,22 +297,7 @@
       "end": "2027-01-06"
     },
     {
-      "name": "Hero Rally",
-      "start": "2027-01-04",
-      "end": "2027-01-18"
-    },
-    {
-      "name": "Swordland Showdown",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
       "name": "Alliance Championship Event",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
-      "name": "Alliance Brawl Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -325,6 +310,21 @@
       "name": "Alliance Mobilization",
       "start": "2027-01-04",
       "end": "2027-01-10"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
+      "name": "Hero Rally",
+      "start": "2027-01-04",
+      "end": "2027-01-18"
     },
     {
       "name": "Sanctuary Battle",
@@ -352,14 +352,14 @@
       "end": "2027-01-18"
     },
     {
-      "name": "Eternity's Reach",
-      "start": "2027-01-12",
-      "end": "2027-01-13"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2027-01-12",
       "end": "2027-01-15"
+    },
+    {
+      "name": "Eternity's Reach",
+      "start": "2027-01-12",
+      "end": "2027-01-13"
     },
     {
       "name": "All Out Event",
@@ -377,17 +377,17 @@
       "end": "2027-01-20"
     },
     {
-      "name": "Hero Rally",
-      "start": "2027-01-18",
-      "end": "2027-02-01"
-    },
-    {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2027-01-18",
       "end": "2027-01-25"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Mobilization",
+      "start": "2027-01-18",
+      "end": "2027-01-24"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2027-01-18",
       "end": "2027-01-25"
     },
@@ -397,9 +397,9 @@
       "end": "2027-01-24"
     },
     {
-      "name": "Alliance Mobilization",
+      "name": "Hero Rally",
       "start": "2027-01-18",
-      "end": "2027-01-24"
+      "end": "2027-02-01"
     },
     {
       "name": "Sanctuary Battle",
@@ -422,24 +422,19 @@
       "end": "2027-01-25"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2027-01-24",
-      "end": "2027-01-27"
-    },
-    {
       "name": "Officer project",
       "start": "2027-01-24",
       "end": "2027-01-26"
     },
     {
+      "name": "Hall of Heroes",
+      "start": "2027-01-24",
+      "end": "2027-01-27"
+    },
+    {
       "name": "KVK Day 1",
       "start": "2027-01-25",
       "end": "2027-01-26"
-    },
-    {
-      "name": "Eternity's Reach",
-      "start": "2027-01-26",
-      "end": "2027-01-27"
     },
     {
       "name": "Vikings Vengeance",
@@ -448,6 +443,11 @@
     },
     {
       "name": "KVK Day 2",
+      "start": "2027-01-26",
+      "end": "2027-01-27"
+    },
+    {
+      "name": "Eternity's Reach",
       "start": "2027-01-26",
       "end": "2027-01-27"
     },
@@ -477,22 +477,7 @@
       "end": "2027-02-03"
     },
     {
-      "name": "Hero Rally",
-      "start": "2027-02-01",
-      "end": "2027-02-15"
-    },
-    {
-      "name": "Swordland Showdown",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
       "name": "Alliance Championship Event",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
-      "name": "Alliance Brawl Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -505,6 +490,21 @@
       "name": "Alliance Mobilization",
       "start": "2027-02-01",
       "end": "2027-02-07"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
+      "name": "Hero Rally",
+      "start": "2027-02-01",
+      "end": "2027-02-15"
     },
     {
       "name": "Sanctuary Battle",
@@ -532,14 +532,14 @@
       "end": "2027-02-15"
     },
     {
-      "name": "Eternity's Reach",
-      "start": "2027-02-09",
-      "end": "2027-02-10"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2027-02-09",
       "end": "2027-02-12"
+    },
+    {
+      "name": "Eternity's Reach",
+      "start": "2027-02-09",
+      "end": "2027-02-10"
     },
     {
       "name": "All Out Event",
