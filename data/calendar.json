@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-17T04:25:31Z",
+  "_generatedAt": "2026-12-17T14:49:07Z",
   "events": [
     {
       "name": "Kvk Day 4",
@@ -37,17 +37,17 @@
       "end": "2026-12-13"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2026-12-07",
-      "end": "2026-12-14"
-    },
-    {
       "name": "Hero Rally",
       "start": "2026-12-07",
       "end": "2026-12-21"
     },
     {
       "name": "Merchant Empire Event",
+      "start": "2026-12-07",
+      "end": "2026-12-14"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -102,11 +102,6 @@
       "end": "2026-12-23"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2026-12-21",
-      "end": "2026-12-27"
-    },
-    {
       "name": "Alliance Championship Event",
       "start": "2026-12-21",
       "end": "2026-12-28"
@@ -117,14 +112,19 @@
       "end": "2026-12-27"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2026-12-21",
-      "end": "2026-12-28"
-    },
-    {
       "name": "Hero Rally",
       "start": "2026-12-21",
       "end": "2027-01-04"
+    },
+    {
+      "name": "Tri-Alliance Clash",
+      "start": "2026-12-21",
+      "end": "2026-12-27"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2026-12-21",
+      "end": "2026-12-28"
     },
     {
       "name": "Sanctuary Battle",
@@ -217,17 +217,17 @@
       "end": "2027-01-10"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
       "name": "Hero Rally",
       "start": "2027-01-04",
       "end": "2027-01-18"
     },
     {
       "name": "Merchant Empire Event",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -282,11 +282,6 @@
       "end": "2027-01-20"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-01-18",
-      "end": "2027-01-24"
-    },
-    {
       "name": "Alliance Championship Event",
       "start": "2027-01-18",
       "end": "2027-01-25"
@@ -297,14 +292,19 @@
       "end": "2027-01-24"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-01-18",
-      "end": "2027-01-25"
-    },
-    {
       "name": "Hero Rally",
       "start": "2027-01-18",
       "end": "2027-02-01"
+    },
+    {
+      "name": "Tri-Alliance Clash",
+      "start": "2027-01-18",
+      "end": "2027-01-24"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2027-01-18",
+      "end": "2027-01-25"
     },
     {
       "name": "Sanctuary Battle",
@@ -397,17 +397,17 @@
       "end": "2027-02-07"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
       "name": "Hero Rally",
       "start": "2027-02-01",
       "end": "2027-02-15"
     },
     {
       "name": "Merchant Empire Event",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -462,11 +462,6 @@
       "end": "2027-02-17"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-02-15",
-      "end": "2027-02-21"
-    },
-    {
       "name": "Alliance Championship Event",
       "start": "2027-02-15",
       "end": "2027-02-22"
@@ -477,14 +472,19 @@
       "end": "2027-02-21"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-02-15",
-      "end": "2027-02-22"
-    },
-    {
       "name": "Hero Rally",
       "start": "2027-02-15",
       "end": "2027-03-01"
+    },
+    {
+      "name": "Tri-Alliance Clash",
+      "start": "2027-02-15",
+      "end": "2027-02-21"
+    },
+    {
+      "name": "Swordland Showdown",
+      "start": "2027-02-15",
+      "end": "2027-02-22"
     },
     {
       "name": "Sanctuary Battle",
