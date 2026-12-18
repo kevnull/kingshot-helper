@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-18T03:43:11Z",
+  "_generatedAt": "2026-12-18T10:15:51Z",
   "events": [
     {
       "name": "KvK Day 5",
@@ -22,12 +22,17 @@
       "end": "2026-12-14"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2026-12-07",
+      "end": "2026-12-14"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2026-12-07",
       "end": "2026-12-13"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Brawl Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -40,11 +45,6 @@
       "name": "Hero Rally",
       "start": "2026-12-07",
       "end": "2026-12-21"
-    },
-    {
-      "name": "Alliance Brawl Event",
-      "start": "2026-12-07",
-      "end": "2026-12-14"
     },
     {
       "name": "Sanctuary Battle",
@@ -97,14 +97,19 @@
       "end": "2026-12-23"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2026-12-21",
+      "end": "2026-12-28"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2026-12-21",
       "end": "2026-12-27"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Tri-Alliance Clash",
       "start": "2026-12-21",
-      "end": "2026-12-28"
+      "end": "2026-12-27"
     },
     {
       "name": "Alliance Championship Event",
@@ -115,11 +120,6 @@
       "name": "Hero Rally",
       "start": "2026-12-21",
       "end": "2027-01-04"
-    },
-    {
-      "name": "Tri-Alliance Clash",
-      "start": "2026-12-21",
-      "end": "2026-12-27"
     },
     {
       "name": "Fishing Tournament",
@@ -142,14 +142,14 @@
       "end": "2026-12-28"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2026-12-27",
-      "end": "2026-12-30"
-    },
-    {
       "name": "Officer project",
       "start": "2026-12-27",
       "end": "2026-12-29"
+    },
+    {
+      "name": "Hall of Heroes",
+      "start": "2026-12-27",
+      "end": "2026-12-30"
     },
     {
       "name": "KVK Day 1",
@@ -162,14 +162,14 @@
       "end": "2026-12-30"
     },
     {
-      "name": "KVK Day 2",
-      "start": "2026-12-29",
-      "end": "2026-12-30"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2026-12-29",
       "end": "2027-01-01"
+    },
+    {
+      "name": "KVK Day 2",
+      "start": "2026-12-29",
+      "end": "2026-12-30"
     },
     {
       "name": "KVK Day 3",
@@ -202,12 +202,17 @@
       "end": "2027-01-11"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-01-04",
       "end": "2027-01-10"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Brawl Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -220,11 +225,6 @@
       "name": "Hero Rally",
       "start": "2027-01-04",
       "end": "2027-01-18"
-    },
-    {
-      "name": "Alliance Brawl Event",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
     },
     {
       "name": "Sanctuary Battle",
@@ -277,14 +277,19 @@
       "end": "2027-01-20"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2027-01-18",
+      "end": "2027-01-25"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-01-18",
       "end": "2027-01-24"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Tri-Alliance Clash",
       "start": "2027-01-18",
-      "end": "2027-01-25"
+      "end": "2027-01-24"
     },
     {
       "name": "Alliance Championship Event",
@@ -295,11 +300,6 @@
       "name": "Hero Rally",
       "start": "2027-01-18",
       "end": "2027-02-01"
-    },
-    {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-01-18",
-      "end": "2027-01-24"
     },
     {
       "name": "Fishing Tournament",
@@ -322,14 +322,14 @@
       "end": "2027-01-25"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2027-01-24",
-      "end": "2027-01-27"
-    },
-    {
       "name": "Officer project",
       "start": "2027-01-24",
       "end": "2027-01-26"
+    },
+    {
+      "name": "Hall of Heroes",
+      "start": "2027-01-24",
+      "end": "2027-01-27"
     },
     {
       "name": "KVK Day 1",
@@ -342,14 +342,14 @@
       "end": "2027-01-27"
     },
     {
-      "name": "KVK Day 2",
-      "start": "2027-01-26",
-      "end": "2027-01-27"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2027-01-26",
       "end": "2027-01-29"
+    },
+    {
+      "name": "KVK Day 2",
+      "start": "2027-01-26",
+      "end": "2027-01-27"
     },
     {
       "name": "KVK Day 3",
@@ -382,12 +382,17 @@
       "end": "2027-02-08"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-02-01",
       "end": "2027-02-07"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Brawl Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -400,11 +405,6 @@
       "name": "Hero Rally",
       "start": "2027-02-01",
       "end": "2027-02-15"
-    },
-    {
-      "name": "Alliance Brawl Event",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
     },
     {
       "name": "Sanctuary Battle",
@@ -457,14 +457,19 @@
       "end": "2027-02-17"
     },
     {
+      "name": "Swordland Showdown",
+      "start": "2027-02-15",
+      "end": "2027-02-22"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-02-15",
       "end": "2027-02-21"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Tri-Alliance Clash",
       "start": "2027-02-15",
-      "end": "2027-02-22"
+      "end": "2027-02-21"
     },
     {
       "name": "Alliance Championship Event",
@@ -475,11 +480,6 @@
       "name": "Hero Rally",
       "start": "2027-02-15",
       "end": "2027-03-01"
-    },
-    {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-02-15",
-      "end": "2027-02-21"
     },
     {
       "name": "Fishing Tournament",
@@ -502,14 +502,14 @@
       "end": "2027-02-22"
     },
     {
-      "name": "Hall of Heroes",
-      "start": "2027-02-21",
-      "end": "2027-02-24"
-    },
-    {
       "name": "Officer project",
       "start": "2027-02-21",
       "end": "2027-02-23"
+    },
+    {
+      "name": "Hall of Heroes",
+      "start": "2027-02-21",
+      "end": "2027-02-24"
     },
     {
       "name": "KVK Day 1",
@@ -522,14 +522,14 @@
       "end": "2027-02-24"
     },
     {
-      "name": "KVK Day 2",
-      "start": "2027-02-23",
-      "end": "2027-02-24"
-    },
-    {
       "name": "Vikings Vengeance",
       "start": "2027-02-23",
       "end": "2027-02-26"
+    },
+    {
+      "name": "KVK Day 2",
+      "start": "2027-02-23",
+      "end": "2027-02-24"
     },
     {
       "name": "KVK Day 3",
