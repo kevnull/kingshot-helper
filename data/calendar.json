@@ -1,11 +1,6 @@
 {
-  "_generatedAt": "2026-12-18T23:17:56Z",
+  "_generatedAt": "2026-12-19T03:39:23Z",
   "events": [
-    {
-      "name": "KvK Day 5",
-      "start": "2026-12-04",
-      "end": "2026-12-05"
-    },
     {
       "name": "KvK Castle Battle",
       "start": "2026-12-05",
@@ -17,12 +12,22 @@
       "end": "2026-12-09"
     },
     {
+      "name": "Hero Rally",
+      "start": "2026-12-07",
+      "end": "2026-12-21"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2026-12-07",
       "end": "2026-12-13"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Swordland Showdown",
+      "start": "2026-12-07",
+      "end": "2026-12-14"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -32,17 +37,7 @@
       "end": "2026-12-14"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2026-12-07",
-      "end": "2026-12-14"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2026-12-07",
-      "end": "2026-12-21"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Brawl Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -97,6 +92,11 @@
       "end": "2026-12-23"
     },
     {
+      "name": "Hero Rally",
+      "start": "2026-12-21",
+      "end": "2027-01-04"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2026-12-21",
       "end": "2026-12-27"
@@ -110,11 +110,6 @@
       "name": "Tri-Alliance Clash",
       "start": "2026-12-21",
       "end": "2026-12-27"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2026-12-21",
-      "end": "2027-01-04"
     },
     {
       "name": "Alliance Championship Event",
@@ -197,12 +192,22 @@
       "end": "2027-01-06"
     },
     {
+      "name": "Hero Rally",
+      "start": "2027-01-04",
+      "end": "2027-01-18"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-01-04",
       "end": "2027-01-10"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Swordland Showdown",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -212,17 +217,7 @@
       "end": "2027-01-11"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-01-04",
-      "end": "2027-01-18"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Brawl Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -277,6 +272,11 @@
       "end": "2027-01-20"
     },
     {
+      "name": "Hero Rally",
+      "start": "2027-01-18",
+      "end": "2027-02-01"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-01-18",
       "end": "2027-01-24"
@@ -290,11 +290,6 @@
       "name": "Tri-Alliance Clash",
       "start": "2027-01-18",
       "end": "2027-01-24"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-01-18",
-      "end": "2027-02-01"
     },
     {
       "name": "Alliance Championship Event",
@@ -377,12 +372,22 @@
       "end": "2027-02-03"
     },
     {
+      "name": "Hero Rally",
+      "start": "2027-02-01",
+      "end": "2027-02-15"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-02-01",
       "end": "2027-02-07"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Swordland Showdown",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -392,17 +397,7 @@
       "end": "2027-02-08"
     },
     {
-      "name": "Swordland Showdown",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-02-01",
-      "end": "2027-02-15"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Alliance Brawl Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -457,6 +452,11 @@
       "end": "2027-02-17"
     },
     {
+      "name": "Hero Rally",
+      "start": "2027-02-15",
+      "end": "2027-03-01"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-02-15",
       "end": "2027-02-21"
@@ -470,11 +470,6 @@
       "name": "Tri-Alliance Clash",
       "start": "2027-02-15",
       "end": "2027-02-21"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-02-15",
-      "end": "2027-03-01"
     },
     {
       "name": "Alliance Championship Event",
@@ -545,6 +540,11 @@
       "name": "KvK Day 5",
       "start": "2027-02-26",
       "end": "2027-02-27"
+    },
+    {
+      "name": "KvK Castle Battle",
+      "start": "2027-02-27",
+      "end": "2027-02-28"
     }
   ]
 }
