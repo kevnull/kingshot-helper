@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-20T03:23:30Z",
+  "_generatedAt": "2026-12-20T09:52:46Z",
   "events": [
     {
       "name": "Hall of Heroes",
@@ -12,7 +12,12 @@
       "end": "2026-12-13"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
+      "start": "2026-12-07",
+      "end": "2026-12-21"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -22,7 +27,7 @@
       "end": "2026-12-14"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
     },
@@ -30,11 +35,6 @@
       "name": "Alliance Brawl Event",
       "start": "2026-12-07",
       "end": "2026-12-14"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2026-12-07",
-      "end": "2026-12-21"
     },
     {
       "name": "Sanctuary Battle",
@@ -92,9 +92,9 @@
       "end": "2026-12-27"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
       "start": "2026-12-21",
-      "end": "2026-12-28"
+      "end": "2027-01-04"
     },
     {
       "name": "Swordland Showdown",
@@ -107,9 +107,9 @@
       "end": "2026-12-27"
     },
     {
-      "name": "Hero Rally",
+      "name": "Alliance Championship Event",
       "start": "2026-12-21",
-      "end": "2027-01-04"
+      "end": "2026-12-28"
     },
     {
       "name": "Fishing Tournament",
@@ -192,7 +192,12 @@
       "end": "2027-01-10"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
+      "start": "2027-01-04",
+      "end": "2027-01-18"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -202,7 +207,7 @@
       "end": "2027-01-11"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -210,11 +215,6 @@
       "name": "Alliance Brawl Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-01-04",
-      "end": "2027-01-18"
     },
     {
       "name": "Sanctuary Battle",
@@ -272,9 +272,9 @@
       "end": "2027-01-24"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
       "start": "2027-01-18",
-      "end": "2027-01-25"
+      "end": "2027-02-01"
     },
     {
       "name": "Swordland Showdown",
@@ -287,9 +287,9 @@
       "end": "2027-01-24"
     },
     {
-      "name": "Hero Rally",
+      "name": "Alliance Championship Event",
       "start": "2027-01-18",
-      "end": "2027-02-01"
+      "end": "2027-01-25"
     },
     {
       "name": "Fishing Tournament",
@@ -372,7 +372,12 @@
       "end": "2027-02-07"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
+      "start": "2027-02-01",
+      "end": "2027-02-15"
+    },
+    {
+      "name": "Swordland Showdown",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -382,7 +387,7 @@
       "end": "2027-02-08"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -390,11 +395,6 @@
       "name": "Alliance Brawl Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
-    },
-    {
-      "name": "Hero Rally",
-      "start": "2027-02-01",
-      "end": "2027-02-15"
     },
     {
       "name": "Sanctuary Battle",
@@ -452,9 +452,9 @@
       "end": "2027-02-21"
     },
     {
-      "name": "Alliance Championship Event",
+      "name": "Hero Rally",
       "start": "2027-02-15",
-      "end": "2027-02-22"
+      "end": "2027-03-01"
     },
     {
       "name": "Swordland Showdown",
@@ -467,9 +467,9 @@
       "end": "2027-02-21"
     },
     {
-      "name": "Hero Rally",
+      "name": "Alliance Championship Event",
       "start": "2027-02-15",
-      "end": "2027-03-01"
+      "end": "2027-02-22"
     },
     {
       "name": "Fishing Tournament",
