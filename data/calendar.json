@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-26T23:20:02Z",
+  "_generatedAt": "2026-12-27T03:58:50Z",
   "events": [
     {
       "name": "Hall of Heroes",
@@ -12,14 +12,14 @@
       "end": "2026-12-21"
     },
     {
-      "name": "Vikings Vengeance",
-      "start": "2026-12-15",
-      "end": "2026-12-18"
-    },
-    {
       "name": "Eternity's Reach",
       "start": "2026-12-15",
       "end": "2026-12-16"
+    },
+    {
+      "name": "Vikings Vengeance",
+      "start": "2026-12-15",
+      "end": "2026-12-18"
     },
     {
       "name": "All Out Event",
@@ -37,12 +37,7 @@
       "end": "2026-12-23"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2026-12-21",
-      "end": "2026-12-27"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2026-12-21",
       "end": "2026-12-28"
     },
@@ -52,24 +47,29 @@
       "end": "2027-01-04"
     },
     {
+      "name": "Tri-Alliance Clash",
+      "start": "2026-12-21",
+      "end": "2026-12-27"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2026-12-21",
       "end": "2026-12-27"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2026-12-21",
       "end": "2026-12-28"
-    },
-    {
-      "name": "Fishing Tournament",
-      "start": "2026-12-22",
-      "end": "2026-12-25"
     },
     {
       "name": "Sanctuary Battle",
       "start": "2026-12-22",
       "end": "2026-12-26"
+    },
+    {
+      "name": "Fishing Tournament",
+      "start": "2026-12-22",
+      "end": "2026-12-25"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -82,14 +82,14 @@
       "end": "2026-12-28"
     },
     {
-      "name": "Officer project",
-      "start": "2026-12-27",
-      "end": "2026-12-29"
-    },
-    {
       "name": "Hall of Heroes",
       "start": "2026-12-27",
       "end": "2026-12-30"
+    },
+    {
+      "name": "Officer project",
+      "start": "2026-12-27",
+      "end": "2026-12-29"
     },
     {
       "name": "KVK Day 1",
@@ -97,9 +97,9 @@
       "end": "2026-12-29"
     },
     {
-      "name": "Vikings Vengeance",
+      "name": "Eternity's Reach",
       "start": "2026-12-29",
-      "end": "2027-01-01"
+      "end": "2026-12-30"
     },
     {
       "name": "KVK Day 2",
@@ -107,9 +107,9 @@
       "end": "2026-12-30"
     },
     {
-      "name": "Eternity's Reach",
+      "name": "Vikings Vengeance",
       "start": "2026-12-29",
-      "end": "2026-12-30"
+      "end": "2027-01-01"
     },
     {
       "name": "KVK Day 3",
@@ -142,12 +142,7 @@
       "end": "2027-01-11"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -162,7 +157,12 @@
       "end": "2027-01-10"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Merchant Empire Event",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -192,14 +192,14 @@
       "end": "2027-01-18"
     },
     {
-      "name": "Vikings Vengeance",
-      "start": "2027-01-12",
-      "end": "2027-01-15"
-    },
-    {
       "name": "Eternity's Reach",
       "start": "2027-01-12",
       "end": "2027-01-13"
+    },
+    {
+      "name": "Vikings Vengeance",
+      "start": "2027-01-12",
+      "end": "2027-01-15"
     },
     {
       "name": "All Out Event",
@@ -217,12 +217,7 @@
       "end": "2027-01-20"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-01-18",
-      "end": "2027-01-24"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2027-01-18",
       "end": "2027-01-25"
     },
@@ -232,24 +227,29 @@
       "end": "2027-02-01"
     },
     {
+      "name": "Tri-Alliance Clash",
+      "start": "2027-01-18",
+      "end": "2027-01-24"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-01-18",
       "end": "2027-01-24"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2027-01-18",
       "end": "2027-01-25"
-    },
-    {
-      "name": "Fishing Tournament",
-      "start": "2027-01-19",
-      "end": "2027-01-22"
     },
     {
       "name": "Sanctuary Battle",
       "start": "2027-01-19",
       "end": "2027-01-23"
+    },
+    {
+      "name": "Fishing Tournament",
+      "start": "2027-01-19",
+      "end": "2027-01-22"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -262,14 +262,14 @@
       "end": "2027-01-25"
     },
     {
-      "name": "Officer project",
-      "start": "2027-01-24",
-      "end": "2027-01-26"
-    },
-    {
       "name": "Hall of Heroes",
       "start": "2027-01-24",
       "end": "2027-01-27"
+    },
+    {
+      "name": "Officer project",
+      "start": "2027-01-24",
+      "end": "2027-01-26"
     },
     {
       "name": "KVK Day 1",
@@ -277,9 +277,9 @@
       "end": "2027-01-26"
     },
     {
-      "name": "Vikings Vengeance",
+      "name": "Eternity's Reach",
       "start": "2027-01-26",
-      "end": "2027-01-29"
+      "end": "2027-01-27"
     },
     {
       "name": "KVK Day 2",
@@ -287,9 +287,9 @@
       "end": "2027-01-27"
     },
     {
-      "name": "Eternity's Reach",
+      "name": "Vikings Vengeance",
       "start": "2027-01-26",
-      "end": "2027-01-27"
+      "end": "2027-01-29"
     },
     {
       "name": "KVK Day 3",
@@ -322,12 +322,7 @@
       "end": "2027-02-08"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -342,7 +337,12 @@
       "end": "2027-02-07"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Merchant Empire Event",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -372,14 +372,14 @@
       "end": "2027-02-15"
     },
     {
-      "name": "Vikings Vengeance",
-      "start": "2027-02-09",
-      "end": "2027-02-12"
-    },
-    {
       "name": "Eternity's Reach",
       "start": "2027-02-09",
       "end": "2027-02-10"
+    },
+    {
+      "name": "Vikings Vengeance",
+      "start": "2027-02-09",
+      "end": "2027-02-12"
     },
     {
       "name": "All Out Event",
@@ -397,12 +397,7 @@
       "end": "2027-02-17"
     },
     {
-      "name": "Tri-Alliance Clash",
-      "start": "2027-02-15",
-      "end": "2027-02-21"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2027-02-15",
       "end": "2027-02-22"
     },
@@ -412,24 +407,29 @@
       "end": "2027-03-01"
     },
     {
+      "name": "Tri-Alliance Clash",
+      "start": "2027-02-15",
+      "end": "2027-02-21"
+    },
+    {
       "name": "Alliance Mobilization",
       "start": "2027-02-15",
       "end": "2027-02-21"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Alliance Championship Event",
       "start": "2027-02-15",
       "end": "2027-02-22"
-    },
-    {
-      "name": "Fishing Tournament",
-      "start": "2027-02-16",
-      "end": "2027-02-19"
     },
     {
       "name": "Sanctuary Battle",
       "start": "2027-02-16",
       "end": "2027-02-20"
+    },
+    {
+      "name": "Fishing Tournament",
+      "start": "2027-02-16",
+      "end": "2027-02-19"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -442,14 +442,14 @@
       "end": "2027-02-22"
     },
     {
-      "name": "Officer project",
-      "start": "2027-02-21",
-      "end": "2027-02-23"
-    },
-    {
       "name": "Hall of Heroes",
       "start": "2027-02-21",
       "end": "2027-02-24"
+    },
+    {
+      "name": "Officer project",
+      "start": "2027-02-21",
+      "end": "2027-02-23"
     },
     {
       "name": "KVK Day 1",
@@ -457,9 +457,9 @@
       "end": "2027-02-23"
     },
     {
-      "name": "Vikings Vengeance",
+      "name": "Eternity's Reach",
       "start": "2027-02-23",
-      "end": "2027-02-26"
+      "end": "2027-02-24"
     },
     {
       "name": "KVK Day 2",
@@ -467,9 +467,9 @@
       "end": "2027-02-24"
     },
     {
-      "name": "Eternity's Reach",
+      "name": "Vikings Vengeance",
       "start": "2027-02-23",
-      "end": "2027-02-24"
+      "end": "2027-02-26"
     },
     {
       "name": "KVK Day 3",
@@ -502,12 +502,7 @@
       "end": "2027-03-08"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-03-01",
-      "end": "2027-03-08"
-    },
-    {
-      "name": "Alliance Championship Event",
+      "name": "Swordland Showdown",
       "start": "2027-03-01",
       "end": "2027-03-08"
     },
@@ -522,7 +517,12 @@
       "end": "2027-03-07"
     },
     {
-      "name": "Swordland Showdown",
+      "name": "Merchant Empire Event",
+      "start": "2027-03-01",
+      "end": "2027-03-08"
+    },
+    {
+      "name": "Alliance Championship Event",
       "start": "2027-03-01",
       "end": "2027-03-08"
     },
@@ -540,6 +540,11 @@
       "name": "Mystic Divination Event",
       "start": "2027-03-05",
       "end": "2027-03-07"
+    },
+    {
+      "name": "Hall of Heroes",
+      "start": "2027-03-07",
+      "end": "2027-03-10"
     }
   ]
 }
