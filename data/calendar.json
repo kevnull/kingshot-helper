@@ -1,5 +1,5 @@
 {
-  "_generatedAt": "2026-12-30T18:58:01Z",
+  "_generatedAt": "2026-12-31T00:50:37Z",
   "events": [
     {
       "name": "All Out Event",
@@ -42,14 +42,14 @@
       "end": "2027-01-04"
     },
     {
-      "name": "Sanctuary Battle",
-      "start": "2026-12-22",
-      "end": "2026-12-26"
-    },
-    {
       "name": "Fishing Tournament",
       "start": "2026-12-22",
       "end": "2026-12-25"
+    },
+    {
+      "name": "Sanctuary Battle",
+      "start": "2026-12-22",
+      "end": "2026-12-26"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -122,17 +122,12 @@
       "end": "2027-01-11"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-01-04",
-      "end": "2027-01-11"
-    },
-    {
       "name": "Swordland Showdown",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Merchant Empire Event",
       "start": "2027-01-04",
       "end": "2027-01-11"
     },
@@ -145,6 +140,11 @@
       "name": "Hero Rally",
       "start": "2027-01-04",
       "end": "2027-01-18"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2027-01-04",
+      "end": "2027-01-11"
     },
     {
       "name": "Sanctuary Battle",
@@ -222,14 +222,14 @@
       "end": "2027-02-01"
     },
     {
-      "name": "Sanctuary Battle",
-      "start": "2027-01-19",
-      "end": "2027-01-23"
-    },
-    {
       "name": "Fishing Tournament",
       "start": "2027-01-19",
       "end": "2027-01-22"
+    },
+    {
+      "name": "Sanctuary Battle",
+      "start": "2027-01-19",
+      "end": "2027-01-23"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -302,17 +302,12 @@
       "end": "2027-02-08"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-02-01",
-      "end": "2027-02-08"
-    },
-    {
       "name": "Swordland Showdown",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Merchant Empire Event",
       "start": "2027-02-01",
       "end": "2027-02-08"
     },
@@ -325,6 +320,11 @@
       "name": "Hero Rally",
       "start": "2027-02-01",
       "end": "2027-02-15"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2027-02-01",
+      "end": "2027-02-08"
     },
     {
       "name": "Sanctuary Battle",
@@ -402,14 +402,14 @@
       "end": "2027-03-01"
     },
     {
-      "name": "Sanctuary Battle",
-      "start": "2027-02-16",
-      "end": "2027-02-20"
-    },
-    {
       "name": "Fishing Tournament",
       "start": "2027-02-16",
       "end": "2027-02-19"
+    },
+    {
+      "name": "Sanctuary Battle",
+      "start": "2027-02-16",
+      "end": "2027-02-20"
     },
     {
       "name": "Desert Trial Event / Champion's Way Event",
@@ -482,17 +482,12 @@
       "end": "2027-03-08"
     },
     {
-      "name": "Merchant Empire Event",
-      "start": "2027-03-01",
-      "end": "2027-03-08"
-    },
-    {
       "name": "Swordland Showdown",
       "start": "2027-03-01",
       "end": "2027-03-08"
     },
     {
-      "name": "Alliance Brawl Event",
+      "name": "Merchant Empire Event",
       "start": "2027-03-01",
       "end": "2027-03-08"
     },
@@ -505,6 +500,11 @@
       "name": "Hero Rally",
       "start": "2027-03-01",
       "end": "2027-03-15"
+    },
+    {
+      "name": "Alliance Brawl Event",
+      "start": "2027-03-01",
+      "end": "2027-03-08"
     },
     {
       "name": "Sanctuary Battle",
